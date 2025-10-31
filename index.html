@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-danger">
+      <div class="container">
+        <a class="navbar-brand text-light" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link active text-light" aria-current="page" href="#"
+              >Home</a
+            >
+            <a class="nav-link text-light" href="#">Features</a>
+            <a class="nav-link text-light" href="#">Pricing</a>
+            <a class="nav-link text-light" href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="p-5 text-center bg-light border-bottom">
+      <div class="container">
+        <h1 class="text-danger display-4 fw-bold fs-1">
+          Selamat Datang di Website Bootstrap
+        </h1>
+        <p class="lead fs-6 my-3" mt-3>
+          Ini adalah contoh Halaman web Front-end,Responsive, dan Staylish Yang
+          di buat HANYA dengan kelas-kelas utilitas dan Komponen Bootstrap
+        </p>
+        <button type="button" class="btn btn-danger btn-lg">Danger</button>
+        <button type="button" class="btn btn-outline-secondary btn-lg">
+          Secondary
+        </button>
+      </div>
+    </header>
+
+    <section id="feature" class="py-5">
+      <div class="container">
+        <p class="h2 text-center fs-3 text-secondary pb-3">
+          ✨ Fitur Utama Kami
+        </p>
+
+        <div class="row">
+          <div class="col-sm-4 mb-3 mb-sm-0">
+            <div class="card">
+              <div class="card-body text-center">
+                <h5 class="card-title text-success">Special title treatment</h5>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <a href="#" class="btn btn-outline-success">Go somewhere</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-4 mb-3 mb-sm-0">
+            <div class="card">
+              <div class="card-body text-center">
+                <h5 class="card-title text-info">Special title treatment</h5>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <a href="#" class="btn btn-outline-info">Go somewhere</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="card">
+              <div class="card-body text-center">
+                <h5 class="card-title text-warning">Special title treatment</h5>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <a href="#" class="btn btn-outline-warning">Go somewhere</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <div class="container text-center">
+          <div class="row align-items-center">
+            <div class="col text-start">
+              <h2 class="text-primary fw-bold">Apa itu Bootstrap?</h2>
+              <p class="lead fs-5">
+                Bootstrap adalah framework HTML, CSS, dan JS paling populer
+                untuk mengembangkan proyek responsif "mobile-first" di web.
+              </p>
+              <p class="text-muted fs-6">
+                Dengan hanya menggunakan kelas-kelas bawaan, kita dapat
+                merancang tata letak (Grid System), menata elemen (Typography,
+                Colors), dan menambahkan interaktivitas (Components) tanpa
+                menulis CSS dan JavaScript vanilla tambahan.
+              </p>
+            </div>
+            <div class="col bg-white py-5 rounded shadow-sm">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="150"
+                height="150"
+                fill="currentColor"
+                class="bi bi-bootstrap-fill text-primary"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M6.375 7.125A.375.375 0 1 1 6 7.5h.375v-.375zm0 1.5h.375v-.75H6v.75zm.375 1.5H6v-.375h.375V9h.375v1.125zm0 1.5h.375v-.75H6v.75zm.375 1.5H6v-.375h.375V12h.375v1.125zM11.5 7.5h.375v.375H11.5v-.375zm0 1.5h.375v-.375H11.5v.375zm0 1.5h.375v-.375H11.5v.375zm0 1.5h.375v-.375H11.5v.375zm0 1.5h.375v-.375H11.5v.375zM8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm3.75 4.5h-.375V4h-.75v.5h-.375v.75H11.5v.75h.375v.375H11.5v.75h-.375v.75h-.75v.75h-.375v.375H11.5v.75h.375v.75h.75v.75h-.375V14H6v-.75H5.625v.375H5.25v-.375H4.875v-.375H4.5v-.375H4.125v-.375H3.75v-.375H3.375V11.5H3v-.375H2.625V11h-.375v-.75H1.875v-.375H1.5V9.75H1.125V9.375H.75V9H.375V8.625H0V8.25H0V7.5H.375V7.125H.75V6.75H1.125V6.375H1.5V6H1.875V5.625H2.25V5.25H2.625V4.875H3V4.5H3.375V4.125H3.75V3.75H4.125V3.375H4.5V3H4.875V2.625H5.25V2.25H5.625V1.875H6V1.5H6.375V1.125H6.75V.75H7.125V.375H7.5V0H8v.375h.375V.75h.375v.375h.375v.375h.375V2.25h.375v.375h.375V3h.375v.375h.375V3.75h.375V4.125h.375V4.5h.375V4.875h.375V5.25h.375V5.625h.375V6h.375v.375h.375v.375h.375V7.125h.375V7.5H16V8.25H16V8.625H15.625V9H15.25v.375H14.875v.375H14.5V10.5h.375v.375H15.25V11.25H15.625V12H16v.75h-.375v.75h-.375v.75h-.375v.375h-.375V14h-.375v.375H13.5V15H8z"
+                />
+
+                          
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark py-2">
+      <div class="container">
+        <p class="text-light text-center">@2025 Proyek Bootstrap Sederhana Tanpa CSS/JS tambahan</p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
